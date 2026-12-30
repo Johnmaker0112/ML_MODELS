@@ -51,6 +51,3 @@ plt.title("Polynomial Regression")
 plt.legend()
 plt.grid(True)
 plt.show()
-git add linear_regression/
-git commit -m "Add polynomial regression implementation"
-git push origin Main
